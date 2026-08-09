@@ -1,4 +1,4 @@
-module dns.providers.ipp
+module github.com/xendri/caddy-dns-template
 
 go 1.25.1
 
