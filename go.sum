@@ -50,8 +50,8 @@ github.com/quic-go/quic-go v0.61.0 h1:ui88A53s8MSVYLC56en0KQ17HARk+9986Dn0SBfKNv
 github.com/quic-go/quic-go v0.61.0/go.mod h1:9So2anK4Tp22URSQq00k+Vo2PNkle96ycDPDHL4s9vs=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
-github.com/xendri/libdns-ipp v0.1.0 h1:ZyLPy4EF8iWJYy36DOqpRuQZIgUWwVlD06wTvExdYpg=
-github.com/xendri/libdns-ipp v0.1.0/go.mod h1:KEqdtYi6xzNiLTNjk+iX+LEQNl1uzjrzThEMyvYQW+U=
+github.com/xendri/libdns-ipp v0.1.2 h1:8J+EAfiFyTq/yqvhIR1Ij1Y4DqDq3jh64s5r8x0EEYI=
+github.com/xendri/libdns-ipp v0.1.2/go.mod h1:KEqdtYi6xzNiLTNjk+iX+LEQNl1uzjrzThEMyvYQW+U=
 github.com/zeebo/assert v1.3.0 h1:g7C04CbJuIDKNPFHmsk4hwZDO5O+kntRxzaUoNXj+IQ=
 github.com/zeebo/assert v1.3.0/go.mod h1:Pq9JiuJQpG8JLJdtkwrJESF0Foym2/D9XMU5ciN/wJ0=
 github.com/zeebo/blake3 v0.2.4 h1:KYQPkhpRtcqh0ssGYcKLG1JYvddkEA8QwCM/yBqhaZI=
