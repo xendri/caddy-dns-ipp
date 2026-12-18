@@ -1,0 +1,11 @@
+[tools]
+go = "1.27"
+"go:github.com/caddyserver/xcaddy/cmd/xcaddy" = "0.4.7"
+
+[tasks.build]
+description = "Build the module"
+run = "go build ./..."
+
+[tasks.e2e]
+description = "Build Caddy and get a staging certificate (needs IPP_API_TOKEN, IPP_TEST_DOMAIN)"
+run = "./e2e/run.sh"
